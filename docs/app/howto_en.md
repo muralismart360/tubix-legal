@@ -20,3 +20,9 @@ Each level shows a small order bar. Put the shown colours in the numbered tubes 
 
 # Safe mode
 Safe mode (Settings) blocks any move that would make the level impossible, so you can never get stuck.
+
+# Save the egg
+Some levels have an egg in a jar. Follow the rule shown on the card (finish a colour first, within a number of pours, or two colours in order). Save the egg and finish the level for extra coins. A sleeping egg never stops the level.
+
+# Codex
+The book button on the home screen explains every tube, power and egg rule.
